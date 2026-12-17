@@ -1,6 +1,6 @@
 # AidQuest — front-end prototype, consolidated revision
 
-Plain HTML, CSS and JavaScript. No React, npm, build step or backend.
+Plain HTML, CSS and JavaScript.
 
 ## Run
 Extract the ZIP to a new folder. Open `index.html` in Chrome or Edge. For consistent storage, use VS Code Live Server or run `python -m http.server 8000` in this folder and open http://localhost:8000. Use the same origin/browser throughout a demo. The optional Google Fonts stylesheet needs internet; the app has system-font fallbacks.
