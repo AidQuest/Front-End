@@ -234,7 +234,27 @@ Choose your region. Information is bundled for offline viewing.|اختر منط�
 Sign in with your email and password.|سجل الدخول بالبريد الإلكتروني وكلمة المرور.
 Calculated from your saved activity in this browser.|تُحسب من نشاطك المحفوظ في هذا المتصفح.
 Browser-local demo rankings; not a shared online leaderboard.|ترتيب تجريبي محلي وليس ترتيبًا مشتركًا عبر الإنترنت.
-Educational prototype only. Not medical advice or a substitute for professional training. Content requires specialist validation.|نموذج تعليمي فقط، وليس نصيحة طبية أو بديلًا عن التدريب المتخصص. يحتاج المحتوى إلى مراجعة مختص.`.split('\n').map(l=>l.split('|')));
+Educational prototype only. Not medical advice or a substitute for professional training. Content requires specialist validation.|نموذج تعليمي فقط، وليس نصيحة طبية أو بديلًا عن التدريب المتخصص. يحتاج المحتوى إلى مراجعة مختص.
+Mark lesson complete (+25 XP)|إتمام الدرس (+25 نقطة)
+Lesson completed (+25 XP)|تم إتمام الدرس (+25 نقطة)
+Lesson read|تمت قراءة الدرس
+Badge unlocked|تم فتح شارة جديدة
+Ideal action sequence|تسلسل الإجراءات المثالي
+Scenario failed|فشلت المحاكاة
+Quit scenario|إنهاء المحاكاة
+Quit saved practice|إلغاء التدريب المحفوظ
+Simulation mode|وضع المحاكاة
+Standard AI scenario|محاكاة الذكاء الاصطناعي القياسية
+Simulate AI timeout (>3 s cached fallback)|محاكاة تأخر الذكاء الاصطناعي (سيناريو احتياطي)
+Fallback scenario active|السيناريو الاحتياطي نشط
+Adaptive difficulty updated|تم تحديث مستوى الصعوبة التكيفي
+See failure summary|عرض ملخص الفشل
+Critical medical error · 0 XP for this run|خطأ طبي حرج · 0 نقطة لهذه المحاولة
+Scenario failed · 0 XP awarded|فشلت المحاكاة · 0 نقطة مكتسبة
+First Responder|المستجيب الأول
+Protocol Master|متقن البروتوكولات
+7-Day Lifesaver|منقذ 7 أيام
+Quiz Ace|نجم الاختبارات`.split('\n').map(l=>l.split('|')));
 Object.assign(STRINGS.ar,UI_AR);
 const localizeUI = root => {
  if(state.lang!=='ar')return;
